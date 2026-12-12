@@ -2,7 +2,7 @@ import os
 
 # Phone Dies at 1% entry (v1, final pick): writes one joke line to entry.txt.
 
-ENTRY = "My phone died at 1% mid-call with Mum, so she has spent forty minutes telling my voicemail to wear a coat."
+ENTRY = "At 1% I spent my last text on \"love you\" instead of my address, so my wife knows my feelings but not which ditch I'm in."
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
 
